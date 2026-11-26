@@ -9,12 +9,14 @@ const footerLinks = [
 ];
 
 const bottles = [
-  '/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png',
-  '/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png',
-  '/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png',
-  '/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png',
-  '/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png',
-  '/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png',
+  { src: '/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png', scale: 1 },
+  { src: '/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png', scale: 1.07 },
+  { src: '/images/greentea.png', scale: 0.88 },
+  { src: '/images/coffe.png', scale: 0.87 },
+  { src: '/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png', scale: 1 },
+  { src: '/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png', scale: 1.07 },
+  { src: '/images/greentea.png', scale: 0.88 },
+  { src: '/images/coffe.png', scale: 0.87 },
 ];
 
 export default function SiteFooter() {
@@ -36,14 +38,14 @@ export default function SiteFooter() {
 
       {/* Bottle parade */}
       <div className="flex items-end justify-center gap-3 overflow-hidden border-b-4 border-white/10 px-4 py-6 sm:gap-6">
-        {bottles.map((src, i) => (
+        {bottles.map((b, i) => (
           <div
             key={i}
             className="relative h-24 w-12 flex-shrink-0 sm:h-32 sm:w-16 opacity-60 hover:opacity-100 transition-opacity"
-            style={{ transform: `rotate(${(i % 2 === 0 ? -1 : 1) * 6}deg)` }}
+            style={{ transform: `rotate(${(i % 2 === 0 ? -1 : 1) * 6}deg) scale(${b.scale})` }}
           >
             <Image
-              src={src}
+              src={b.src}
               alt=""
               fill
               sizes="64px"

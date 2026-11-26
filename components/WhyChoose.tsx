@@ -26,13 +26,13 @@ export default function WhyChoose() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="relative h-[420px] w-full overflow-hidden rounded-3xl border-8 border-[var(--near-black)] shadow-[12px_12px_0_var(--near-black)]">
+            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border-8 border-[var(--near-black)] shadow-[12px_12px_0_var(--near-black)]">
               <Image
-                src="/images/Two_kombucha_bottles_with_fruits_202608051201.jpeg"
-                alt="bu.bucha — dua botol kombucha dengan buah-buahan segar"
+                src="/images/FullProduct.jpeg"
+                alt="bu.bucha — empat varian kombucha: Original, Bunga Telang, Green Tea, dan Coffee dengan bahan segar"
                 fill
                 sizes="(max-width:768px) 100vw, 50vw"
-                className="object-cover"
+                className="object-cover object-center"
               />
               {/* Overlay label */}
               <div className="absolute bottom-4 left-4 rounded-full border-4 border-[var(--near-black)] bg-[var(--yellow)] px-5 py-2 font-label text-xs font-bold uppercase tracking-widest text-[var(--near-black)] shadow-[3px_3px_0_var(--near-black)]">

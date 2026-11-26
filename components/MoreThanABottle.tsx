@@ -10,7 +10,7 @@ const features = [
   { title: 'Tanpa pengawet',     icon: '🌿' },
   { title: 'Raw & unpasteurized', icon: '✅' },
   { title: 'Vegan friendly',     icon: '🌱' },
-  { title: 'Bebas gluten',       icon: '🌾' },
+  { title: 'Naturally Fermented',       icon: '🫧' },
 ];
 
 export default function MoreThanABottle() {

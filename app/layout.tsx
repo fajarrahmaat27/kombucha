@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: "bu.bucha — Kombucha Fermentasi Asli Indonesia",
   description:
     "Kombucha raw, hidup, dan penuh rasa. Dibuat kecil-kecilan dari teh pilihan. Probiotik aktif, gula rendah, tanpa pengawet.",
-  keywords: ["kombucha", "fermentasi", "probiotik", "minuman sehat", "bunga telang"],
+  keywords: ["kombucha", "fermentasi", "probiotik", "minuman sehat", "bunga telang", "green tea", "coffee kombucha"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

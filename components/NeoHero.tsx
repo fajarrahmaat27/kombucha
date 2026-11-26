@@ -134,7 +134,7 @@ export default function NeoHero() {
           </motion.div>
         </div>
 
-        {/* ── RIGHT: Bottles + starburst ── */}
+        {/* ── RIGHT: 4 Bottles + starburst ── */}
         <div className="relative mt-8 flex w-full flex-shrink-0 items-end justify-center
                         sm:mt-0 sm:w-auto sm:flex-1"
           style={{ height: 'clamp(340px, 60vh, 580px)' }}
@@ -147,7 +147,7 @@ export default function NeoHero() {
             aria-hidden
             viewBox="0 0 500 500"
             className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
-            style={{ width: 'clamp(260px, 45vh, 480px)', height: 'clamp(260px, 45vh, 480px)' }}
+            style={{ width: 'clamp(280px, 48vh, 500px)', height: 'clamp(280px, 48vh, 500px)' }}
           >
             <path
               fill="var(--peach-coral)"
@@ -158,63 +158,129 @@ export default function NeoHero() {
             />
           </motion.svg>
 
-          {/* Bottle 1 — Orange / Original */}
+          {/* Bottle 1 — Original Black Tea (Far Left) */}
           <motion.div
-            initial={{ y: 100, opacity: 0, rotate: -20 }}
-            animate={{ y: 0, opacity: 1, rotate: -10 }}
+            initial={{ y: 100, opacity: 0, rotate: -22 }}
+            animate={{ y: 0, opacity: 1, rotate: -11 }}
             transition={{ type: 'spring', bounce: 0.4, duration: 1.1, delay: 0.1 }}
             className="absolute z-20"
             style={{
-              left: '8%',
-              bottom: '0',
-              width: 'clamp(110px, 14vw, 200px)',
-              height: 'clamp(280px, 48vh, 480px)',
+              left: '-2%',
+              bottom: '4%',
+              width: '34%',
+              height: '74%',
             }}
           >
             <motion.div
-              animate={{ y: [0, -14, 0] }}
-              transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
+              animate={{ y: [0, -12, 0] }}
+              transition={{ duration: 4.4, repeat: Infinity, ease: 'easeInOut' }}
               style={{ position: 'relative', width: '100%', height: '100%' }}
             >
               <Image
                 src="/images/Orange_kombucha_bottle_on_white_202608051156-removebg-preview.png"
-                alt="bu.bucha Original — botol oranye"
+                alt="bu.bucha Original Black Tea"
                 fill
                 sizes="(max-width:640px) 120px, 200px"
                 className="object-contain"
-                style={{ filter: 'drop-shadow(12px 12px 0 rgba(0,0,0,0.7))' }}
+                style={{ filter: 'drop-shadow(10px 10px 0 rgba(0,0,0,0.7))' }}
                 priority
               />
             </motion.div>
           </motion.div>
 
-          {/* Bottle 2 — Purple / Butterfly Pea */}
+          {/* Bottle 2 — Green Tea (Center Left) */}
           <motion.div
-            initial={{ y: 100, opacity: 0, rotate: 20 }}
-            animate={{ y: 0, opacity: 1, rotate: 8 }}
-            transition={{ type: 'spring', bounce: 0.4, duration: 1.1, delay: 0.2 }}
-            className="absolute z-20"
+            initial={{ y: 110, opacity: 0, rotate: -12 }}
+            animate={{ y: 0, opacity: 1, rotate: -4 }}
+            transition={{ type: 'spring', bounce: 0.4, duration: 1.1, delay: 0.18 }}
+            className="absolute z-30"
             style={{
-              right: '8%',
-              bottom: '0',
-              width: 'clamp(110px, 14vw, 200px)',
-              height: 'clamp(280px, 48vh, 480px)',
+              left: '21%',
+              bottom: '14%',
+              width: '34%',
+              height: '74%',
             }}
           >
             <motion.div
-              animate={{ y: [0, -18, 0] }}
-              transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+              animate={{ y: [0, -16, 0] }}
+              transition={{ duration: 4.8, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }}
               style={{ position: 'relative', width: '100%', height: '100%' }}
             >
-              <Image
-                src="/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png"
-                alt="bu.bucha Butterfly Pea — botol ungu"
-                fill
-                sizes="(max-width:640px) 120px, 200px"
-                className="object-contain"
-                style={{ filter: 'drop-shadow(12px 12px 0 rgba(0,0,0,0.7))' }}
-                priority
-              />
+              <div className="relative h-full w-full" style={{ transform: 'scale(0.92)' }}>
+                <Image
+                  src="/images/greentea.png"
+                  alt="bu.bucha Green Tea"
+                  fill
+                  sizes="(max-width:640px) 120px, 200px"
+                  className="object-contain"
+                  style={{ filter: 'drop-shadow(10px 10px 0 rgba(0,0,0,0.7))' }}
+                  priority
+                />
+              </div>
+            </motion.div>
+          </motion.div>
+
+          {/* Bottle 3 — Coffee (Center Right) */}
+          <motion.div
+            initial={{ y: 110, opacity: 0, rotate: 12 }}
+            animate={{ y: 0, opacity: 1, rotate: 4 }}
+            transition={{ type: 'spring', bounce: 0.4, duration: 1.1, delay: 0.24 }}
+            className="absolute z-30"
+            style={{
+              right: '21%',
+              bottom: '14%',
+              width: '34%',
+              height: '74%',
+            }}
+          >
+            <motion.div
+              animate={{ y: [0, -15, 0] }}
+              transition={{ duration: 5.1, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
+              style={{ position: 'relative', width: '100%', height: '100%' }}
+            >
+              <div className="relative h-full w-full" style={{ transform: 'scale(0.91)' }}>
+                <Image
+                  src="/images/coffe.png"
+                  alt="bu.bucha Coffee Black Tea"
+                  fill
+                  sizes="(max-width:640px) 120px, 200px"
+                  className="object-contain"
+                  style={{ filter: 'drop-shadow(10px 10px 0 rgba(0,0,0,0.7))' }}
+                  priority
+                />
+              </div>
+            </motion.div>
+          </motion.div>
+
+          {/* Bottle 4 — Butterfly Pea (Far Right) */}
+          <motion.div
+            initial={{ y: 100, opacity: 0, rotate: 22 }}
+            animate={{ y: 0, opacity: 1, rotate: 11 }}
+            transition={{ type: 'spring', bounce: 0.4, duration: 1.1, delay: 0.3 }}
+            className="absolute z-20"
+            style={{
+              right: '-2%',
+              bottom: '4%',
+              width: '34%',
+              height: '74%',
+            }}
+          >
+            <motion.div
+              animate={{ y: [0, -14, 0] }}
+              transition={{ duration: 4.7, repeat: Infinity, ease: 'easeInOut', delay: 1.1 }}
+              style={{ position: 'relative', width: '100%', height: '100%' }}
+            >
+              <div className="relative h-full w-full" style={{ transform: 'scale(1.07)' }}>
+                <Image
+                  src="/images/Purple_kombucha_bottle_on_white_202608051201-removebg-preview.png"
+                  alt="bu.bucha Butterfly Pea"
+                  fill
+                  sizes="(max-width:640px) 120px, 200px"
+                  className="object-contain"
+                  style={{ filter: 'drop-shadow(10px 10px 0 rgba(0,0,0,0.7))' }}
+                  priority
+                />
+              </div>
             </motion.div>
           </motion.div>
 
@@ -222,25 +288,31 @@ export default function NeoHero() {
           <motion.span
             animate={{ y: [0, -10, 0], rotate: [0, 18, 0] }}
             transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute left-[3%] top-[20%] z-10 select-none text-4xl sm:text-5xl"
+            className="absolute left-[2%] top-[14%] z-10 select-none text-3xl sm:text-5xl"
           >🍋</motion.span>
 
           <motion.span
             animate={{ y: [0, -14, 0], rotate: [0, -22, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 0.6 }}
-            className="absolute right-[3%] top-[15%] z-10 select-none text-4xl sm:text-5xl"
+            className="absolute right-[2%] top-[12%] z-10 select-none text-3xl sm:text-5xl"
           >🫐</motion.span>
 
           <motion.span
             animate={{ y: [0, -8, 0], rotate: [0, 14, 0] }}
             transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut', delay: 1.2 }}
-            className="absolute left-[45%] top-[5%] z-10 select-none text-3xl sm:text-4xl"
+            className="absolute left-[34%] top-[4%] z-10 select-none text-3xl sm:text-4xl"
           >🍵</motion.span>
+
+          <motion.span
+            animate={{ y: [0, -10, 0], rotate: [0, -15, 0] }}
+            transition={{ duration: 3.4, repeat: Infinity, ease: 'easeInOut', delay: 0.9 }}
+            className="absolute right-[32%] top-[4%] z-10 select-none text-3xl sm:text-4xl"
+          >☕</motion.span>
 
           <motion.span
             animate={{ y: [0, -12, 0], rotate: [0, -10, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.3 }}
-            className="absolute right-[30%] bottom-[8%] z-10 select-none text-3xl"
+            className="absolute left-[46%] bottom-[2%] z-10 select-none text-3xl"
           >🌿</motion.span>
         </div>
       </div>
