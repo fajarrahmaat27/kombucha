@@ -39,18 +39,18 @@ export default function CtaSection() {
 
             <p className="mx-auto mt-5 max-w-md text-base text-white/70">
               Botol 250 ml, dikirim dingin, langsung dari batch terbaru.
-              Pesan via WhatsApp — respon cepat.
+              Pesan via DM Instagram @bu.bucha.id — respon cepat.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
               <a
-                id="cta-whatsapp"
-                href="https://wa.me/6280000000000"
+                id="cta-instagram"
+                href="https://www.instagram.com/bu.bucha.id/"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="rounded-full border-4 border-[var(--near-black)] bg-[var(--near-black)] px-10 py-4 font-label text-sm font-bold uppercase tracking-widest text-[var(--lime)] shadow-[5px_5px_0_rgba(0,0,0,0.4)] transition-all hover:-translate-y-1"
               >
-                💬 Pesan via WhatsApp
+                📸 Pesan via Instagram
               </a>
               <a
                 href="#rasa"

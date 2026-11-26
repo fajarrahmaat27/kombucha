@@ -23,9 +23,8 @@ const testimonials = [
 ];
 
 const socials = [
-  { label: 'Instagram', href: '#', icon: '📸' },
+  { label: 'Instagram', href: 'https://www.instagram.com/bu.bucha.id/', icon: '📸' },
   { label: 'TikTok',    href: '#', icon: '🎵' },
-  { label: 'WhatsApp',  href: '#', icon: '💬' },
 ];
 
 export default function SocialProof() {
@@ -62,6 +61,8 @@ export default function SocialProof() {
               <a
                 key={s.label}
                 href={s.href}
+                target={s.href.startsWith('http') ? '_blank' : undefined}
+                rel={s.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                 aria-label={s.label}
                 className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-white/20 bg-white/10 text-xl transition-all hover:border-[var(--lime)] hover:bg-[var(--lime)]/20"
               >
